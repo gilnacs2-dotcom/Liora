@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#F5EEEC"/>
+  <rect y="560" width="800" height="240" fill="#EBE0DC"/>
+  <ellipse cx="400" cy="634" rx="112" ry="16" fill="#D5C4C0"/>
+  <!-- Minimalist tinted lip oil vial -->
+  <rect x="348" y="206" width="104" height="148" rx="14" fill="#CFC0BA"/>
+  <rect x="348" y="206" width="28" height="148" rx="12" fill="#DFD3CE" fill-opacity="0.65"/>
+  <rect x="340" y="350" width="120" height="280" rx="22" fill="#FAF7F5" stroke="#DED2CD" stroke-width="2"/>
+  <rect x="352" y="376" width="96" height="236" rx="14" fill="#B56576" fill-opacity="0.78"/>
+  <rect x="352" y="376" width="96" height="32" rx="10" fill="#C97E8D" fill-opacity="0.6"/>
+  <rect x="364" y="422" width="16" height="162" rx="8" fill="#FFFFFF" fill-opacity="0.28"/>
+  <rect x="362" y="458" width="76" height="88" rx="3" fill="#FAF7F5" fill-opacity="0.92"/>
+  <text x="400" y="492" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#2B2B2B" letter-spacing="1.6">LIORA</text>
+  <text x="400" y="514" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#6F6663" letter-spacing="1.2">LIP OIL</text>
+  <text x="400" y="532" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#8C827E">6 ml</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#F4EEEB"/>
+  <rect y="558" width="800" height="242" fill="#E9DFDC"/>
+  <!-- Soft diagonal resting tin shadow -->
+  <ellipse cx="400" cy="526" rx="176" ry="30" fill="#D5C5C1"/>
+  <!-- Open circular lip balm tin -->
+  <circle cx="400" cy="400" r="168" fill="#C9B9B3"/>
+  <circle cx="400" cy="400" r="154" fill="#FAF7F5"/>
+  <circle cx="400" cy="400" r="136" fill="#E5B7BC"/>
+  <circle cx="364" cy="364" r="68" fill="#F1CCD0" fill-opacity="0.55"/>
+  <circle cx="400" cy="400" r="136" stroke="#D5A0A6" stroke-width="2"/>
+  <text x="400" y="394" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#5D3740" letter-spacing="2.4">LIORA</text>
+  <text x="400" y="422" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6F4B53" letter-spacing="2">ROSE BALM · 15 g</text>
+</svg>

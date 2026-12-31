@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#F5EFEC"/>
+  <rect y="562" width="800" height="238" fill="#EAE0DC"/>
+  <ellipse cx="400" cy="634" rx="108" ry="16" fill="#D5C5BF"/>
+  <!-- Minimalist aluminum-style hand cream tube -->
+  <rect x="308" y="182" width="184" height="28" rx="4" fill="#E6DAD5" stroke="#CFC1BB" stroke-width="1.5"/>
+  <path d="M308 208H492L454 576H346L308 208Z" fill="#FAF7F5" stroke="#DDD2CC" stroke-width="2"/>
+  <rect x="342" y="282" width="116" height="176" rx="4" fill="#F1DEDB" fill-opacity="0.55"/>
+  <line x1="366" y1="336" x2="434" y2="336" stroke="#9D4E5F" stroke-width="2"/>
+  <text x="400" y="368" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#2B2B2B" letter-spacing="2">LIORA</text>
+  <text x="400" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#6F6663" letter-spacing="1.4">HAND CREAM</text>
+  <text x="400" y="424" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#8C827E">75 ml</text>
+  <path d="M366 576H434V622C434 628 429 632 424 632H376C371 632 366 628 366 622V576Z" fill="#2B2B2B"/>
+</svg>

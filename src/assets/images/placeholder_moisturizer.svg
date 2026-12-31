@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#F3ECE9"/>
+  <rect y="565" width="800" height="235" fill="#E8DDD9"/>
+  <ellipse cx="400" cy="618" rx="164" ry="22" fill="#D4C5BF"/>
+  <!-- Minimalist cream jar -->
+  <rect x="260" y="348" width="280" height="266" rx="28" fill="#FAF7F5" stroke="#DDD2CD" stroke-width="2"/>
+  <rect x="276" y="366" width="248" height="230" rx="18" fill="#F1E6E2" fill-opacity="0.65"/>
+  <rect x="246" y="290" width="308" height="72" rx="16" fill="#C9B9B3"/>
+  <rect x="246" y="290" width="308" height="18" rx="9" fill="#D6C8C3"/>
+  <rect x="308" y="424" width="184" height="118" rx="4" fill="#FFFFFF" fill-opacity="0.9" stroke="#E5DCD9" stroke-width="1.5"/>
+  <line x1="364" y1="456" x2="436" y2="456" stroke="#9D4E5F" stroke-width="2"/>
+  <text x="400" y="484" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#2B2B2B" letter-spacing="2">LIORA</text>
+  <text x="400" y="508" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6F6663" letter-spacing="1.5">MOISTURE CREAM</text>
+  <text x="400" y="528" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#8C827E">50 ml</text>
+  <rect x="282" y="378" width="22" height="196" rx="11" fill="#FFFFFF" fill-opacity="0.45"/>
+</svg>

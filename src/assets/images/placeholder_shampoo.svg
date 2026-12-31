@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <rect width="800" height="800" fill="#F2EDE9"/>
+  <rect y="562" width="800" height="238" fill="#E6DDD8"/>
+  <ellipse cx="400" cy="634" rx="134" ry="18" fill="#D2C5BE"/>
+  <!-- Tall minimalist shampoo bottle -->
+  <rect x="358" y="168" width="84" height="58" rx="8" fill="#2B2B2B"/>
+  <rect x="330" y="220" width="140" height="28" rx="10" fill="#46403E"/>
+  <path d="M300 296C300 264 326 238 358 238H442C474 238 500 264 500 296V604C500 620 487 632 472 632H328C313 632 300 620 300 604V296Z" fill="#DFD4CE" stroke="#CFC2BA" stroke-width="2"/>
+  <rect x="328" y="348" width="144" height="196" rx="4" fill="#FAF7F5" stroke="#E5DCD9" stroke-width="1.5"/>
+  <line x1="364" y1="398" x2="436" y2="398" stroke="#9D4E5F" stroke-width="2"/>
+  <text x="400" y="432" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#2B2B2B" letter-spacing="2">LIORA</text>
+  <text x="400" y="458" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#6F6663" letter-spacing="1.6">MILD SHAMPOO</text>
+  <text x="400" y="492" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#8C827E">250 ml</text>
+  <rect x="316" y="286" width="20" height="314" rx="10" fill="#FFFFFF" fill-opacity="0.32"/>
+</svg>
