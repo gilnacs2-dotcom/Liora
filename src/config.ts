@@ -41,7 +41,6 @@ export const STORE_CONFIG = {
   /** Approximate shipping/location note shown cleanly in footer and Contact FAQ */
   locationNote: 'Mumbai, India',
   dispatchNote: 'Orders are confirmed personally on WhatsApp and dispatched within 2 working days.',
-  freeShippingThreshold: 1499,
 } as const;
 
 export function formatPrice(amount: number): string {

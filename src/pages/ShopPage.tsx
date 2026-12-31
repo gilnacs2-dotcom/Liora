@@ -170,7 +170,11 @@ export function ShopPage() {
             })}
           </div>
 
-          <p className="text-xs text-[#5C5553] tabular-nums whitespace-nowrap">
+          <p
+            aria-live="polite"
+            aria-atomic="true"
+            className="text-xs text-[#5C5553] tabular-nums whitespace-nowrap"
+          >
             Showing {filteredProducts.length} of {PRODUCTS.length} products
           </p>
         </div>

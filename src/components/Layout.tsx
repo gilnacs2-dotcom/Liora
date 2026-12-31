@@ -21,6 +21,17 @@ export function Layout({ children }: { children: ReactNode }) {
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, [location.pathname, location.search]);
 
+  useEffect(() => {
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setMobileMenuOpen(false);
+        dismissToast();
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [dismissToast]);
+
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF7F5] text-[#2B2B2B]">
       <a
@@ -31,7 +42,7 @@ export function Layout({ children }: { children: ReactNode }) {
       </a>
 
       <header className="sticky top-0 z-40 border-b border-[#E5DCD9] bg-[#FAF7F5]/95 backdrop-blur-sm">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8 h-16">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 md:gap-8 px-4 sm:px-6 lg:px-8 h-16">
           {/* Zone 1: Brand wordmark */}
           <Link
             to="/"
